@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://www.mcbsistemas.com/WcfServicos" elementFormDefault="qualified" targetNamespace="http://www.mcbsistemas.com/WcfServicos" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="GetEnderecoByCep">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="cep" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEnderecoByCepResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetEnderecoByCepResult" nillable="true" type="tns:Endereco" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="Endereco">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Logradouro" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Numero" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Endereco" nillable="true" type="tns:Endereco" />
+</xs:schema>

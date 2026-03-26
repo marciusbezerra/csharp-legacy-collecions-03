@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="5e3b9005-008e-46ce-abe2-3e9066f2cff9" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:2707/Enderecamento.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Enderecamento.disco" MetadataType="Disco" ID="eda2ec55-de3b-44e8-a932-e845984be68d" SourceId="1" SourceUrl="http://localhost:2707/Enderecamento.svc?disco" />
+    <MetadataFile FileName="Enderecamento.xsd" MetadataType="Schema" ID="5251339c-fb55-4706-9a6c-0462f788f613" SourceId="1" SourceUrl="http://localhost:2707/Enderecamento.svc?xsd=xsd0" />
+    <MetadataFile FileName="Enderecamento.wsdl" MetadataType="Wsdl" ID="ae068795-af65-4ec5-82d8-58e1454771bd" SourceId="1" SourceUrl="http://localhost:2707/Enderecamento.svc?wsdl" />
+    <MetadataFile FileName="Enderecamento1.wsdl" MetadataType="Wsdl" ID="ed146a43-c837-4f4d-aa3d-9cdf83e04e08" SourceId="1" SourceUrl="http://localhost:2707/Enderecamento.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="Enderecamento1.xsd" MetadataType="Schema" ID="62ea7c82-ebbd-498f-b135-f77ad85bd80a" SourceId="1" SourceUrl="http://localhost:2707/Enderecamento.svc?xsd=xsd1" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

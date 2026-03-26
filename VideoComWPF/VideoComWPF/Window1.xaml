@@ -1,0 +1,14 @@
+﻿<Window x:Class="VideoComWPF.Window1"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Window1" Height="300" Width="300">
+    <Grid>
+        <MediaElement Margin="10,12,9,74" Name="meVideo" LoadedBehavior="Manual" />
+        <Button Height="23" HorizontalAlignment="Left" Margin="9,0,0,24" Name="btRetorna" VerticalAlignment="Bottom" Width="42" Click="btRetorna_Click">&lt;&lt;</Button>
+        <Button Height="23" Margin="53,0,0,24" Name="btAvanca" VerticalAlignment="Bottom" HorizontalAlignment="Left" Width="42" Click="btAvanca_Click">&gt;&gt;</Button>
+        <Button Height="23" HorizontalAlignment="Left" Margin="98,0,0,24" Name="btPausa" VerticalAlignment="Bottom" Width="42" Click="btPausa_Click">||</Button>
+        <Button Height="23" HorizontalAlignment="Right" Margin="0,0,70,24" Name="btPara" VerticalAlignment="Bottom" Width="42" Click="btPara_Click">[ ]</Button>
+        <Button Height="23" Margin="143,0,115,24" Name="btTocar" VerticalAlignment="Bottom" Click="btTocar_Click">&gt;</Button>
+        <Button Height="23" HorizontalAlignment="Right" Margin="0,0,25,24" Name="btAbre" VerticalAlignment="Bottom" Width="42" Click="btAbre_Click">Abrir</Button>
+    </Grid>
+</Window>
